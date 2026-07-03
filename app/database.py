@@ -1,7 +1,7 @@
 """In-memory data store with seed data.
 
-A real deployment would swap this for a proper database; for the workshop it is a
-set of module-level dicts keyed by id, plus a couple of tiny id sequences.
+A real deployment would swap this for a proper database; here it is a set of
+module-level dicts keyed by id, plus a couple of small id sequences.
 """
 
 from __future__ import annotations

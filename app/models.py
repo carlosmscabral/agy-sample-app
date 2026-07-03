@@ -1,7 +1,7 @@
 """Pydantic models for the subscription-billing domain.
 
-This module is intentionally the "clean" reference: every model is fully typed,
-documented, and uses enums/validators where appropriate.
+Every model is fully typed and documented, using enums and validators where
+appropriate.
 """
 
 from __future__ import annotations

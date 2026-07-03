@@ -4,7 +4,7 @@ A small but realistic **subscription-billing SaaS API** built with FastAPI. It
 models users, pricing plans, subscriptions, and invoices, with simple API-key
 auth and an in-memory data store seeded at startup.
 
-This project is a sandbox codebase for a hands-on CLI workshop.
+It is intended as a compact, self-contained example service.
 
 ## Requirements
 

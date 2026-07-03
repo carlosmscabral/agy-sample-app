@@ -1,7 +1,6 @@
 """FastAPI application for the subscription-billing API.
 
-All routes live here. Some handlers are intentionally doing a lot at once; this is
-the file learners will refactor during the workshop.
+Defines all HTTP routes for users, plans, subscriptions, and invoices.
 """
 
 from __future__ import annotations
@@ -66,8 +65,6 @@ def create_subscription(
     payload: SubscriptionCreateRequest,
     _: str = Depends(require_api_key),
 ):
-    # NOTE: this handler validates, applies business rules, creates the invoice,
-    # and persists everything all in one place. It is deliberately doing too much.
     if payload.user_id not in database.users:
         raise HTTPException(status_code=404, detail="User not found")
 
